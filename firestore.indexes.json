@@ -1,0 +1,20 @@
+{
+  "indexes": [],
+  "fieldOverrides": [],
+  "collectionGroupIndexes": [
+    {
+      "collectionGroup": "members",
+      "queryScope": "COLLECTION_GROUP",
+      "indexes": [
+        {
+          "fieldPath": "uid",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "sharingStatus",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ]
+}

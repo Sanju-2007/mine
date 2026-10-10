@@ -1,0 +1,46 @@
+name: aura
+description: Aura - Privacy-first live location-sharing app for trusted groups.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase Core and Services
+  firebase_core: ^3.2.0
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  cloud_functions: ^5.0.2
+  firebase_messaging: ^15.0.2
+  
+  # Maps and Location
+  permission_handler: ^11.1.0
+  geolocator: ^10.1.0
+  
+  # Rive for UI Animations
+  rive: ^0.12.3
+  
+  # Utilities
+  crypto: ^3.0.3 # For hashing contact numbers
+  shared_preferences: ^2.2.2
+  uuid: ^4.3.3
+  http: ^1.1.0
+  battery_plus: ^5.0.3
+  file_picker: ^8.0.0
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/rive/
+    - assets/sounds/
